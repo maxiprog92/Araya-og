@@ -1,0 +1,3663 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* fconfiguracion de la fuente para la web */
+
+@font-face {
+    font-family: "Norse";
+    src: url(../fonts/norse/Norse.otf) format('otf'),
+        url('../fonts/') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+html {
+    width: 100%;
+    /* overflow-x: hidden; */
+    scroll-behavior: smooth;
+
+}
+
+h1 {
+    font-family: 'Norse', sans-serif;
+}
+
+h2 {
+    font-family: 'Norse', "Oxanium";
+}
+
+h3 {
+    font-family: "Oxanium", "sans-serif";
+}
+
+p {
+    font-family: "Oxanium", 'Times New Roman', sans-serif;
+}
+
+/* selectores universales over de titulos de la web */
+h2:hover {
+    text-decoration: underline;
+    text-underline-offset: 8px;
+}
+
+h3:hover {
+    text-decoration: underline;
+    text-underline-offset: 8px;
+}
+
+h4:hover {
+    text-decoration: underline;
+    text-underline-offset: 8px;
+}
+
+
+/* configuracion de la seccin del header */
+header {
+    background-image: url(../img/hero/Imagen_Hero_Section_JPG.jpg);
+    background-size: cover;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 11px;
+}
+
+/* configuracion de la caja de navegacion */
+header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    position: fixed;
+    border: solid 1px #0e0d0d;
+    border-bottom: #0e0d0d;
+    width: 100%;
+    gap: 50px;
+
+    transition: all 1.5s ease-in-out;
+    background-color: rgba(56, 53, 53, 0.144)
+}
+
+header nav:hover {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    position: fixed;
+    border: solid 1px #0e0d0d;
+    border-bottom: #0e0d0d;
+    width: 100%;
+    border-bottom: solid 2px #E05B13;
+
+    background-color: rgb(6, 44, 6);
+}
+
+
+
+header nav #logo {
+    display: flex;
+
+}
+
+/* configuraciones de el tamaño de el logotio de la web */
+header nav #logo img {
+    width: 100px;
+
+}
+
+/* selector del menu de navegación */
+
+header nav #list_nav {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    text-decoration: none;
+    justify-content: space-between;
+    width: 50%;
+    list-style: none;
+    /* z index indica la profundida en la que aprase un elemento entre mas numero tenga mas por encima de los objetos estara */
+    z-index: 10px;
+}
+
+/* selector botones links a de la seccion list nav */
+header nav #list_nav a {
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    transition: all 1.1s ease;
+    border:  3px #0e0d0d;
+    border-radius: 25px;
+    padding: 10px 10px;
+    width: auto;
+
+}
+
+header nav #list_nav a:hover    {
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    transition: all 1.1s ease;
+    text-decoration: underline;
+    border: solid 3px #ffffff;
+    border-radius: 25px 0px 25px 0px;
+    padding: 10px 10px;
+    background-color: #C96813;
+    transition: all 1 ease-in-out;
+
+}
+
+
+
+
+
+
+/* selectores menu desplegable nosotros */
+
+header nav #list_nav .submenu1 ul{
+    display: flex;
+    flex-direction: column;
+    color: #E05B13;
+    text-decoration: none;
+    background-color: rgba(32, 97, 6, 0.50);
+    gap: 20px;
+    z-index: 1;
+    width: 400px;
+    height: auto;
+    padding: 20px;
+    list-style: none;
+    border: solid 2px #E05B13;
+    display: none;
+        
+}
+
+header nav #menu_hamburguesa{
+    
+    width: 150px;
+    height: 150px;
+    display: none;
+    
+}
+header nav #menu_hamburguesa img{
+    
+    width: 100%;
+    height: 100%;
+    align-items: center;
+}
+
+
+
+/* configuracion de la caja de los botones cta del nav */
+header nav #bottons_nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 20%;
+    gap: 10px;
+
+}
+
+/* configuracin del boton sign in */
+header nav #bottons_nav #botton_signin {
+    color: rgb(255, 255, 255);
+    border: solid 2px;
+    border-color: #C96813;
+    border-radius: 20px;
+    display: flex;
+    padding: 10px 20px;
+    font-size: 20px;
+    text-decoration: none;
+    transition: all 1.1s ease-in-out;
+    align-items: center;
+    
+}
+
+/* selectro animacion boton sign in hero section */
+header nav #bottons_nav #botton_signin:hover {
+    color: rgb(0, 0, 0);
+    border: solid 2px;
+    border-color: #C96813;
+    border-radius: 20px;
+    display: flex;
+    padding: 10px 20px;
+    font-size: 20px;
+    text-decoration: none;
+    transition: all 1.1s ease-in-out;
+    background-color: #ffffff;
+    align-items: center;
+
+}
+
+
+/* configuracion del boron login in */
+header nav #bottons_nav #botton_loginin {
+    color: #ffff;
+    border: solid 2px;
+    border-color: #C96813;
+    border-radius: 20px;
+    background-color: #163B17;
+    display: flex;
+    padding: 10px 20px;
+    font-size: 20px;
+    text-decoration: none;
+    transition: all 1.1s ease-out;
+    align-items: center;
+
+}
+
+header nav #bottons_nav #botton_loginin:hover {
+    color: #ffff;
+    border: solid 2px;
+    border-color: #C96813;
+    border-radius: 20px;
+    background-color: #63ce67;
+    display: flex;
+    padding: 10px 20px;
+    font-size: 20px;
+    text-decoration: none;
+    
+    transition: all 1.1s ease-out;
+
+}
+
+
+
+/* configuracin seccion contenido del header */
+
+header #header_content {
+    width: 100%;
+    padding-top: 150px;
+    display: flex;
+    justify-content: space-between;
+
+
+
+}
+
+/* configuracion de la seccion izquierda del contenido del header */
+
+header #header_content #header_content_left {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 50px;
+    gap: 66px;
+
+}
+
+/* configuracion del titulo h1 de hero */
+header #header_content #header_content_left h1 {
+    color: #E05B13;
+    font-size: 50px;
+
+
+}
+
+
+/* configuracin del color parrafo del hero */
+header #header_content #header_content_left p {
+    width: 80%;
+    color: #ffff;
+    font-size: 30px;
+}
+
+/* selector de botones cta */
+header #header_content #header_content_left #bottons_CTA_HERO {
+    width: 100%;
+    display: flex;
+    text-align: center;
+    gap: 106px;
+    align-items: center;
+
+}
+
+/* selector boton cta de inscribcion */
+header #header_content #header_content_left #bottons_CTA_HERO #bottons_inscribirme {
+
+    border: solid;
+    border-color: #163B17;
+    border-radius: 20px;
+    display: flex;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    transition: all 1.1s ease-in-out;
+
+
+}
+
+/* animacion  hover boton cta inscribirme */
+header #header_content #header_content_left #bottons_CTA_HERO #bottons_inscribirme:hover {
+
+    border: solid;
+    border-color: #E05B13;
+    border-radius: 20px;
+    display: flex;
+    padding: 10px 20px;
+    width: auto;
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    background-color: #0C530E;
+
+
+}
+
+
+
+
+/* selector boton cta de que redirecciona a seccion de uniformes */
+
+body header #header_content #header_content_left #bottons_CTA_HERO #seleccion_uniforme {
+
+    border: solid;
+    border-color: #163B17;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px;
+    color: white;
+    font-size: 30px;
+    text-decoration: none;
+    transition: all 1.1s ease-in-out;
+
+
+}
+
+/* animacin hover del boton cta seleccion uniforme */
+body header #header_content #header_content_left #bottons_CTA_HERO #seleccion_uniforme:hover {
+
+    border: solid;
+    border-color: #C96813;
+    border-radius: 20px;
+    display: flex;
+    padding: 10px 20px;
+    color: #C96813;
+    font-size: 30px;
+    text-decoration: none;
+    background-color: white;
+
+
+}
+
+
+body header #header_content #header_content_left h3 {
+    color: #C96813;
+    font-size: 30px;
+}
+
+
+/* selector configuracion del texto span de header content left */
+body header #header_content #header_content_left span {
+    font-size: 30px;
+    color: white;
+    text-align: left;
+}
+
+body header #header_content #header_content_right {
+    padding-right: 50px;
+    display: flex;
+    flex-direction: column;
+    background-color: none;
+    width: 50%;
+    justify-content: center;
+
+}
+
+
+body header #header_content #header_content_right h2 {
+
+    font-size: 100px;
+    text-align: right;
+    color: transparent;
+    -webkit-text-stroke: 6px #E05B13;
+
+}
+
+
+/* selector de la seccion del footer del hero section */
+body header #header_footer {
+
+    padding: 50px 200px;
+    width: 100%;
+    
+    display: flex;
+    flex-wrap: wrap;
+    color: aliceblue;
+    background-color: none;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+
+
+
+
+
+body header #header_footer div p {
+
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 500px;
+    align-items: center;
+    font-size: 30px;
+    transition: all 1.2s ease-in-out;
+    font-size: 30px;
+}
+
+body header #header_footer p:hover {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 500px;
+    align-items: center;
+    font-size: 30px;
+    transition: all 1.2s ease-in-out;
+    text-decoration: underline;
+    font-size: 32px;
+}
+
+
+
+
+/* selectores de seccion main */
+body main {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* selector de seccion Quienes somos */
+
+body main #SECTION_QUIENES_SOMOS {
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 200px 100px;
+    justify-content: space-between;
+    gap: 50px;
+    position: relative;
+    z-index: 2;
+
+}
+
+
+
+/* selector titulos de la seccion  article quienes somos */
+body main #SECTION_QUIENES_SOMOS #titulos_textos {
+    color: white;
+    padding: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    border: solid #0C530E .1px;
+    border-radius: 20px;
+
+}
+
+
+/* selector titulo h1 de la seccion quienes somos */
+body main #SECTION_QUIENES_SOMOS #titulos_textos h2 {
+    color: #E05B13;
+    font-size: 60px;
+}
+
+
+body main #SECTION_QUIENES_SOMOS #titulos_textos p {
+    color: white;
+    font-size: 30px;
+}
+
+
+/* selector del article section cards */
+body main #SECTION_QUIENES_SOMOS #SECTION_CARDS {
+    display: flex;
+    align-items: center;
+    align-items: center;
+    text-align: center;
+    
+    width: 100%;
+    padding: 50px 50px;
+    gap: 50px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+
+/* selector de div imagen_left */
+
+body main #SECTION_QUIENES_SOMOS #SECTION_CARDS #imagen_left {
+    width: 40%;
+    display: flex;
+    
+
+}
+
+/* 
+selector imgaen de la izquierda en section cards */
+body main #SECTION_QUIENES_SOMOS #SECTION_CARDS #imagen_left img {
+    width: 100%;
+    transition: all 1.3s ease-in-out;
+    overflow: hidden;
+
+}
+
+/* hover imagen  */
+
+body main #SECTION_QUIENES_SOMOS #SECTION_CARDS #imagen_left img:hover {
+    width: 100%;
+    transition: all 1.3s ease-in-out;
+    transform: scale(1.05);
+
+}
+
+/* selector de caja pmadre de cards de mision y vision */
+body main #SECTION_QUIENES_SOMOS #SECTION_CARDS #CARDS {
+    padding: 82px;
+    width: 50%;
+    display: flex;
+    padding: 60px 0px;
+    gap: 20px;
+
+}
+
+body main #SECTION_QUIENES_SOMOS #SECTION_CARDS #CARDS .mision_vision_cards {
+    width: 100%;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    background-color: #163B17;
+    align-items: left;
+    border: solid 2px;
+    border-color: #0e0d0d;
+    border-radius: 20px 0px 20px 0px;
+    border: solid 2px #e0922a;
+    justify-content: space-between;
+    gap: 10px;
+    position: relative;
+    transition: all 1.5s ease-in;
+    /* overflow: hidden; */
+
+
+
+}
+
+/* hover tajetas mision vision cards */
+body main #SECTION_QUIENES_SOMOS #SECTION_CARDS #CARDS .mision_vision_cards {
+    width: 100%;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    background-color: #163B17;
+    align-items: left;
+    border: solid 2px;
+    border-color: #0e0d0d;
+    border-radius: 20px 0px 20px 0px;
+    border: solid 2px #e0922a;
+    justify-content: space-between;
+    gap: 10px;
+    position: relative;
+    transition: all 1.5s ease-in;
+    /* overflow: hidden; */
+
+
+}
+
+body main #SECTION_QUIENES_SOMOS #SECTION_CARDS #CARDS .mision_vision_cards img {
+    width: 30%;
+    text-align: right;
+    position: absolute;
+    top: -8px;
+    right: 10px;
+    opacity: 0.9;
+}
+
+body main #SECTION_QUIENES_SOMOS #SECTION_CARDS #CARDS .mision_vision_cards h3 {
+    text-align: left;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+}
+
+body main #SECTION_QUIENES_SOMOS #SECTION_CARDS #CARDS .mision_vision_cards p {
+    font-size: 16px;
+    color: #ffffff;
+}
+
+
+
+
+/* SELECTOR DE SECCION INFORMACION DEL EVENTO */
+body main #Informacion_Evento {
+    background-image: url(../img/fondos/background.jpg);
+    padding: 100px;
+    width: 100%;
+
+    /* height: 100vh; */
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: center center;
+
+    gap: 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* selector de configuracion article inforamcion del evento */
+body main #Informacion_Evento #textos_informacion_evento {
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 510px;
+    justify-content: space-between;
+    gap: 50px;
+    color: white;
+
+
+
+}
+
+/* selector de titulo h2 seccion informacion del evento */
+
+body main #Informacion_Evento #textos_informacion_evento h2 {
+    color: #E05B13;
+    font-size: 60px;
+    align-items: center;
+    text-align: center;
+
+}
+
+/* selector de parrafos para seccion informacion del evento */
+body main #Informacion_Evento #textos_informacion_evento p {
+    color: white;
+    font-size: 30px;
+
+}
+
+/* selector de seccion cards informacion del evento */
+body main #Informacion_Evento #section_cards_informacion_del_evento {
+    padding: 0 50px 0px 50px;
+    width: 100%px;
+    height: 445px;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+
+}
+
+
+/* selector configuracion de tarjetas seccion informacion del evento */
+body main #Informacion_Evento #section_cards_informacion_del_evento .tarjetas {
+    width: 33%;
+    height: 391px;
+    overflow: hidden;
+}
+
+
+/* selector titulos h3 */
+body main #Informacion_Evento #section_cards_informacion_del_evento .tarjetas h3 {
+    color: white;
+    font-size: 20px;
+    z-index: 10px;
+
+}
+
+body main #Informacion_Evento #section_cards_informacion_del_evento .tarjetas .card {
+    width: 512px;
+    height: 391px;
+    overflow: hidden;
+}
+
+body main #Informacion_Evento #section_cards_informacion_del_evento .tarjetas .card img {
+    width: 100%;
+    height: 100%;
+    transition: all 1.5s ease-in-out;
+    overflow: hidden;
+
+
+}
+
+body main #Informacion_Evento #section_cards_informacion_del_evento .tarjetas .card img:hover {
+    width: 100%;
+    transition: all 3.5s ease-in-out;
+    transform: scale(1.1);
+
+
+}
+
+
+/* selector de seccion rutas y etapas */
+
+body main #section_RUTAS_ETAPAS {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+
+}
+
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 {
+    background-image: url(../img/fondos/background.jpg);
+    padding: 100px;
+    width: 100%;
+
+    background-position: 100% 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+
+
+
+    gap: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+
+}
+
+/* titulos 2 de etapas :hover */
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 h2 {
+    color: #E05B13;
+    font-size: 60px;
+
+
+}
+
+/* selector caja principal etapas contenido */
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article {
+    display: flex;
+    width: 100%;
+    gap: 60px;
+    justify-content: space-between;
+    align-items: center;
+    height: fit-content;
+
+}
+
+
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article .cards {
+    display: flex;
+    width: 33%;
+    flex-direction: column;
+    gap: 50px;
+
+    align-items: center;
+
+    text-align: center;
+
+}
+
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article .cards img {
+    width: 100%;
+}
+
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article .cards h2 {
+
+    color: white;
+    font-size: 30px;
+    width: 100%;
+}
+
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article .cards .btn {
+    width: fit-content;
+    padding: 10px 20px;
+    border: solid 3px;
+    border-color: #163B17;
+    border-radius: 20px;
+    color: #C96813;
+    text-align: center;
+    font-size: 30px;
+    text-decoration: none;
+    transition: all .5s ease-in-out;
+}
+
+/* animacion boton cta */
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article .cards .btn:hover {
+    width: fit-content;
+    padding: 10px 20px;
+    border: solid 3px;
+    background-color: #163B17;
+    border-color: #163B17;
+    border-radius: 20px;
+    color: #C96813;
+    text-align: center;
+    font-size: 30px;
+    text-decoration: none;
+}
+
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 #icons_position {
+    display: flex;
+
+    width: 260px;
+    height: 88px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 #icons_position .elipses {
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 50px;
+}
+
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article #card1 #img1 {
+    transition: all 0.5s ease-in-out;
+}
+
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article #card1:hover #img1 {
+    transform: scale(1.1);
+
+}
+
+body:has(main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article #card1:hover) #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 #icons_position #elipse1 {
+    transform: scale(1.2);
+}
+
+body:has(main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article #card1) #elipse1 {
+    transition: all 0.5s ease-in-out;
+}
+
+
+/* congifuracion hover 2 cards */
+
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article #card2 #img2 {
+    transition: all 0.5s ease-in-out;
+}
+
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article #card2:hover #img2 {
+    transform: scale(1.1);
+
+}
+
+body:has(main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article #card2:hover) #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 #icons_position #elipse2 {
+    transform: scale(1.2);
+}
+
+body:has(main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article #card2) #elipse2 {
+    transition: all 0.5s ease-in-out;
+}
+
+/* configuracion hover 3 cards */
+
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article #card3 #img3 {
+    transition: all 0.5s ease-in-out;
+}
+
+body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article #card3:hover #img3 {
+    transform: scale(1.1);
+
+}
+
+body:has(main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article #card3:hover) #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 #icons_position #elipse3 {
+    transform: scale(1.2);
+}
+
+body:has(main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 article #card3) #elipse3 {
+    transition: all 0.5s ease-in-out;
+}
+
+
+
+/* SELECTORES RUTAS_ETAPA1 */
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_1 {
+    width: 100%;
+    background-image: url(../img/fondos/background.jpg);
+    padding: 138px 100px;
+    width: 100%;
+    background-position: 100% 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    gap: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+}
+
+/* SELECTORES CLASE TITULOS */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_1 .titulos {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+
+}
+
+
+/* SELECTOR  TITULOS H2 */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_1 .titulos h2 {
+    color: white;
+    font-size: 60px;
+
+
+}
+
+/* SELECTOR SPAN DE TITULOS H2 */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_1 .titulos h2 span {
+    color: #C96813;
+}
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_1 .contenido_etapa_1 {
+    width: 100%;
+    display: flex;
+    gap: 80px;
+
+}
+
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_1 .contenido_etapa_1 img {
+    width: 50%;
+
+}
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_1 .contenido_etapa_1 .text_etapa_1 {
+    width: 100%;
+    display: flex;
+
+    padding: 36px 20px;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+}
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_1 .contenido_etapa_1 .text_etapa_1 h3 {
+    color: white;
+    font-size: 28px;
+}
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_1 .contenido_etapa_1 .text_etapa_1 #especificaciones {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    justify-content: space-between;
+    position: relative;
+
+
+}
+
+/* selectores para parrafos de div especificaciones */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_1 .contenido_etapa_1 .text_etapa_1 #especificaciones p {
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+}
+
+/* selector sapn de parrafos */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_1 .contenido_etapa_1 .text_etapa_1 #especificaciones p span {
+    color: #C96813;
+}
+
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_1 .contenido_etapa_1 .text_etapa_1 #especificaciones .btn {
+    width: fit-content;
+    padding: 10px 20px;
+    border: solid 3px;
+    border-color: #163b17;
+    border-radius: 20px;
+    color: #C96813;
+    text-align: center;
+    font-size: 30px;
+    text-decoration: none;
+    transition: all .5s ease-in-out;
+    position: absolute;
+    right: 70px;
+    top: 121px;
+
+
+
+
+
+
+}
+
+
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_1 .contenido_etapa_1 .text_etapa_1 #especificaciones .btn:hover {
+    width: fit-content;
+    padding: 10px 20px;
+    border: solid 3px;
+    background-color: #163B17;
+    border-color: #C96813;
+    border-radius: 20px;
+    color: #ffffff;
+    text-align: center;
+    font-size: 30px;
+    text-decoration: none;
+    transition: all .5s ease-in-out;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* etapas rutas 2 */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_2 {
+    width: 100%;
+    background-image: url(../img/fondos/background.jpg);
+    padding: 138px 100px;
+    width: 100%;
+    background-position: 100% 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    gap: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+}
+
+
+
+/* SELECTORES CLASE TITULOS */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_2 .titulos {
+    width: 100%;
+
+    align-items: center;
+    text-align: center;
+
+}
+
+
+/* SELECTOR  TITULOS H2 */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_2 .titulos h2 {
+    color: white;
+    font-size: 60px;
+
+
+}
+
+/* SELECTOR SPAN DE TITULOS H2 */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_2 .titulos h2 span {
+    color: #C96813;
+}
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_2 .contenido_etapa_2 {
+    width: 100%;
+    display: flex;
+    gap: 80px;
+
+}
+
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_2 .contenido_etapa_2 img {
+    width: 50%;
+
+}
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_2 .contenido_etapa_2 .text_etapa_2 {
+    width: 100%;
+    display: flex;
+
+    padding: 36px 20px;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+}
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_2 .contenido_etapa_2 .text_etapa_2 h3 {
+    color: white;
+    font-size: 28px;
+}
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_2 .contenido_etapa_2 .text_etapa_2 #especificaciones {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    justify-content: space-between;
+    position: relative;
+
+
+}
+
+/* selectores para parrafos de div especificaciones */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_2 .contenido_etapa_2 .text_etapa_2 #especificaciones p {
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+}
+
+/* selector sapn de parrafos */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_2 .contenido_etapa_2 .text_etapa_2 #especificaciones p span {
+    color: #C96813;
+}
+
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_2 .contenido_etapa_2 .text_etapa_2 #especificaciones .btn {
+    width: fit-content;
+    padding: 10px 20px;
+    border: solid 3px;
+    border-color: #163b17;
+    border-radius: 20px;
+    color: #C96813;
+    text-align: center;
+    font-size: 30px;
+    text-decoration: none;
+    transition: all .5s ease-in-out;
+    position: absolute;
+    right: 70px;
+    top: 121px;
+
+
+
+
+
+
+}
+
+
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_2 .contenido_etapa_2 .text_etapa_2 #especificaciones .btn:hover {
+    width: fit-content;
+    padding: 10px 20px;
+    border: solid 3px;
+    background-color: #163B17;
+    border-color: #C96813;
+    border-radius: 20px;
+    color: #ffffff;
+    text-align: center;
+    font-size: 30px;
+    text-decoration: none;
+    transition: all .5s ease-in-out;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+/* etapas rutas 3 */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_3 {
+    width: 100%;
+    background-image: url(../img/fondos/background.jpg);
+    padding: 138px 100px;
+    width: 100%;
+    background-position: 100% 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    gap: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+}
+
+
+
+/* SELECTORES CLASE TITULOS */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_3 .titulos {
+    width: 100%;
+
+    align-items: center;
+    text-align: center;
+
+}
+
+
+/* SELECTOR  TITULOS H2 */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_3 .titulos h2 {
+    color: white;
+    font-size: 60px;
+
+
+}
+
+/* SELECTOR SPAN DE TITULOS H2 */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_3 .titulos h2 span {
+    color: #C96813;
+}
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_3 .contenido_etapa_3 {
+    width: 100%;
+    display: flex;
+    gap: 80px;
+
+}
+
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_3 .contenido_etapa_3 img {
+    width: 50%;
+
+}
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_3 .contenido_etapa_3 .text_etapa_3 {
+    width: 100%;
+    display: flex;
+
+    padding: 36px 20px;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+}
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_3 .contenido_etapa_3 .text_etapa_3 h3 {
+    color: white;
+    font-size: 28px;
+}
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_3 .contenido_etapa_3 .text_etapa_3 #especificaciones {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    justify-content: space-between;
+    position: relative;
+
+
+}
+
+/* selectores para parrafos de div especificaciones */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_3 .contenido_etapa_3 .text_etapa_3 #especificaciones p {
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+}
+
+/* selector sapn de parrafos */
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_3 .contenido_etapa_3 .text_etapa_3 #especificaciones p span {
+    color: #C96813;
+}
+
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_3 .contenido_etapa_3 .text_etapa_3 #especificaciones .btn {
+    width: fit-content;
+    padding: 10px 20px;
+    border: solid 3px;
+    border-color: #163b17;
+    border-radius: 20px;
+    color: #C96813;
+    text-align: center;
+    font-size: 30px;
+    text-decoration: none;
+    transition: all .5s ease-in-out;
+    position: absolute;
+    right: 70px;
+    top: 121px;
+
+
+
+
+
+
+}
+
+
+
+
+main #section_RUTAS_ETAPAS #RUTAS_ETAPA_3 .contenido_etapa_3 .text_etapa_3 #especificaciones .btn:hover {
+    width: fit-content;
+    padding: 10px 20px;
+    border: solid 3px;
+    background-color: #163B17;
+    border-color: #C96813;
+    border-radius: 20px;
+    color: #ffffff;
+    text-align: center;
+    font-size: 30px;
+    text-decoration: none;
+    transition: all .5s ease-in-out;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* selectores de la seccion uniformes */
+
+body main #section_uniforme {
+    width: fit-content;
+    flex-direction: column;
+    display: flex;
+}
+
+body main #section_uniforme #main_section_uniforme {
+    width: 100vw;
+
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    gap: 36px;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+/* selector tiutlo h2 de seccion uniformes */
+body main #section_uniforme #main_section_uniforme h2 {
+    color: #C96813;
+    font-size: 30px;
+    text-align: center;
+
+
+}
+
+/* selector article  uniforme_evento */
+body main #section_uniforme #main_section_uniforme #uniforme_evento {
+    display: flex;
+    width: 100%;
+
+    gap: 20px;
+}
+
+
+/* selector de paquetes 1 2 y 3 */
+body main #section_uniforme #main_section_uniforme #uniforme_evento .paquetes_uniformes {
+    width: 33%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 17px;
+
+    justify-content: space-between;
+
+}
+
+/* SELECTOR TITULOS H3 LAS CARDS DE PAQUETES DE UNIFORMES SECCION UNIFORMES */
+
+body main #section_uniforme #uniforme_evento .paquetes_uniformes h3 {
+    color: #E05B13;
+    font-size: 30px;
+    text-align: center;
+    transition: all 1.1s ease-in-out;
+
+}
+
+
+/* hover titulo h3 */
+body main #section_uniforme #uniforme_evento .paquetes_uniformes h3:hover {
+    color: #E05B13;
+    font-size: 30px;
+    text-align: center;
+    transition: all 1.1s ease-in-out;
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 8px;
+
+}
+
+
+/* selector span titulos h3 */
+body main #section_uniforme #uniforme_evento .paquetes_uniformes h3 span {
+    font-size: 30px;
+    color: white;
+}
+
+
+/* selector de imagen paquetes uniformes */
+
+body main #section_uniforme #uniforme_evento .paquetes_uniformes img {
+    width: 100%;
+}
+
+/* 
+SELECTOR PARA CONIFGURACION DE LAS TABLAS EN PQUETES DE UNIFORMES SECCION .paquetes_uniformes */
+body main #section_uniforme #uniforme_evento .paquetes_uniformes ul li {
+    color: white;
+    font-size: 25;
+    gap: 17px;
+}
+
+/* SELECTOR  BOTONES CTA PAQUE TE DE UNIFORMES */
+body main #section_uniforme #uniforme_evento .paquetes_uniformes a {
+    display: flex;
+    color: white;
+    padding: 10px 30px;
+    border: solid 3px;
+    border-color: #163B17;
+    border-radius: 20px;
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+
+}
+
+
+/* hover boton  */
+
+body main #section_uniforme #uniforme_evento .paquetes_uniformes a:hover {
+    display: flex;
+    color: white;
+    padding: 10px 30px;
+    border: solid 3px;
+    border-color: #C96813;
+    background-color: #0C530E;
+    border-radius: 20px;
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+
+}
+
+
+
+
+/* selector de seccion uniforme 1 */
+
+body main #section_uniforme #seccion_uniforme_1 {
+    width: 100%;
+
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    gap: 36px;
+    justify-content: space-between;
+    align-items: center;
+    display: none;
+
+}
+
+/* selector id primer paquete  */
+body main #section_uniforme #seccion_uniforme_1 #Primer_paquete {
+    display: flex;
+    flex-direction: column;
+    gap: 41px;
+    align-items: center;
+
+
+
+}
+
+/* selector titulo h3 primer paquete */
+body main #section_uniforme #seccion_uniforme_1 #Primer_paquete h2 span {
+    color: #ffffff;
+    font-size: 30px;
+
+}
+
+/* selector imagen id primer paquete */
+
+body main #section_uniforme #seccion_uniforme_1 #Primer_paquete img {
+    width: 40%;
+
+}
+
+
+/* selector de titulos h2 id primer paquete */
+
+
+body main #section_uniforme #seccion_uniforme_1 #Primer_paquete h2 {
+
+    color: #C96813;
+    font-size: 60px;
+}
+
+/* caja contenedero de lista  con id textos primerpaquete */
+body main #section_uniforme #seccion_uniforme_1 #Primer_paquete #textos_primerpaquete {
+
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 40px;
+    width: 60%;
+    position: relative;
+
+}
+
+
+body main #section_uniforme #seccion_uniforme_1 #Primer_paquete #textos_primerpaquete ul li {
+    font-size: 25px;
+}
+
+/* seudocodigo utilzado para agrandar solo la viñeta sin cambiar el seudoelemnto con esto agrande las viñetas de las listas   */
+li::marker {
+    font-size: 40px;
+}
+
+body main #section_uniforme #seccion_uniforme_1 #Primer_paquete #textos_primerpaquete ul li span {
+    font-size: 30px;
+}
+
+
+/* botones cta */
+
+
+body main #section_uniforme #seccion_uniforme_1 #Primer_paquete #textos_primerpaquete .botones {
+    display: flex;
+    flex-direction: column;
+
+    position: absolute;
+    right: -350px;
+    bottom: 92.5px;
+    gap: 10px;
+}
+
+/* boton regresar */
+body main #section_uniforme #seccion_uniforme_1 #Primer_paquete #textos_primerpaquete .botones #btn1 {
+
+    display: flex;
+    color: white;
+    padding: 10px 30px;
+    border: solid 3px;
+    border-color: #163B17;
+    border-radius: 20px;
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+}
+
+/* hover boton regresar */
+body main #section_uniforme #seccion_uniforme_1 #Primer_paquete #textos_primerpaquete .botones #btn1:hover {
+
+    display: flex;
+    color: white;
+    padding: 10px 30px;
+    border: solid 3px;
+    border-color: #C96813;
+    background-color: #0C530E;
+    border-radius: 20px;
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+}
+
+
+/* boton comprar */
+body main #section_uniforme #seccion_uniforme_1 #Primer_paquete #textos_primerpaquete .botones #btn2 {
+
+    display: flex;
+    color: #C96813;
+    padding: 10px 35px;
+    border: solid 3px;
+    border-color: #163B17;
+    border-radius: 20px;
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+}
+
+/* hover boton comprar */
+body main #section_uniforme #seccion_uniforme_1 #Primer_paquete #textos_primerpaquete .botones #btn2:hover {
+
+    display: flex;
+    color: #163B17;
+    padding: 10px 35px;
+    border: solid 3px;
+    border-color: #163B17;
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+}
+
+
+
+/* selectores para unifore 2 */
+
+
+body main #section_uniforme #seccion_uniforme_2 {
+    width: 100%;
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    gap: 36px;
+    justify-content: space-between;
+    align-items: center;
+    display: none;
+
+}
+
+/* selector id primer paquete  */
+body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete {
+    display: flex;
+    flex-direction: column;
+    gap: 41px;
+    align-items: center;
+
+
+
+}
+
+/* selector titulo h3 primer paquete */
+body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete h2 span {
+    color: #ffffff;
+    font-size: 30px;
+
+}
+
+/* selector imagen id primer paquete */
+
+body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete img {
+    width: 40%;
+
+}
+
+
+/* selector de titulos h2 id primer paquete */
+
+
+body main #section_uniforme #seccion_uniforme_ #Segundo_paquete h2 {
+
+    color: #C96813;
+    font-size: 60px;
+}
+
+/* caja contenedero de lista  con id textos primerpaquete */
+body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete #textos_segundopaquete {
+
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 40px;
+    width: 60%;
+    position: relative;
+
+}
+
+
+body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete #textos_segundopaquete ul li {
+    font-size: 25px;
+}
+
+/* seudocodigo utilzado para agrandar solo la viñeta sin cambiar el seudoelemnto con esto agrande las viñetas de las listas   */
+li::marker {
+    font-size: 40px;
+}
+
+body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete #textos_segundopaquete ul li span {
+    font-size: 30px;
+}
+
+
+/* botones cta */
+
+
+body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete #textos_segundopaquete .botones {
+    display: flex;
+    flex-direction: column;
+
+    position: absolute;
+    right: -350px;
+    bottom: 92.5px;
+    gap: 10px;
+}
+
+/* boton regresar */
+body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete #textos_segundopaquete .botones #btn1 {
+
+    display: flex;
+    color: white;
+    padding: 10px 30px;
+    border: solid 3px;
+    border-color: #163B17;
+    border-radius: 20px;
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+}
+
+/* hover boton regresar */
+body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete #textos_segundopaquete .botones #btn1:hover {
+
+    display: flex;
+    color: white;
+    padding: 10px 30px;
+    border: solid 3px;
+    border-color: #C96813;
+    background-color: #0C530E;
+    border-radius: 20px;
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+}
+
+
+/* boton comprar */
+body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete #textos_segundopaquete .botones #btn2 {
+
+    display: flex;
+    color: #C96813;
+    padding: 10px 35px;
+    border: solid 3px;
+    border-color: #163B17;
+    border-radius: 20px;
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+}
+
+/* hover boton comprar */
+body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete #textos_segundopaquete .botones #btn2:hover {
+
+    display: flex;
+    color: #163B17;
+    padding: 10px 35px;
+    border: solid 3px;
+    border-color: #163B17;
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+}
+
+
+
+
+
+/* SELECTORES TERCER UNIFORME */
+
+
+body main #section_uniforme #seccion_uniforme_3 {
+    width: 100%;
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    gap: 36px;
+    justify-content: space-between;
+    align-items: center;
+    display: none;
+
+}
+
+/* selector id primer paquete  */
+body main #section_uniforme #seccion_uniforme_3 #Tercer_paquete {
+    display: flex;
+    flex-direction: column;
+    gap: 41px;
+    align-items: center;
+
+
+
+}
+
+/* selector titulo h3 primer paquete */
+body main #section_uniforme #seccion_uniforme_3 #Tercer_paquete h2 span {
+    color: #ffffff;
+    font-size: 30px;
+
+}
+
+/* selector imagen id primer paquete */
+
+body main #section_uniforme #seccion_uniforme_3 #Tercer_paquete img {
+    width: 40%;
+
+}
+
+
+/* selector de titulos h2 id primer paquete */
+
+
+body main #section_uniforme #seccion_uniforme_3 #Tercer_paquete h2 {
+
+    color: #C96813;
+    font-size: 60px;
+}
+
+/* caja contenedero de lista  con id textos primerpaquete */
+body main #section_uniforme #seccion_uniforme_3 #Tercer_paquete #textos_tercerpaquete {
+
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 40px;
+    width: 60%;
+    position: relative;
+
+}
+
+
+body main #section_uniforme #seccion_uniforme_3 #Tercer_paquete #textos_tercerpaquete ul li {
+    font-size: 25px;
+}
+
+/* seudocodigo utilzado para agrandar solo la viñeta sin cambiar el seudoelemnto con esto agrande las viñetas de las listas   */
+li::marker {
+    font-size: 40px;
+}
+
+body main #section_uniforme #seccion_uniforme_3 #Tercer_paquete #textos_tercerpaquete ul li span {
+    font-size: 30px;
+}
+
+
+/* botones cta */
+
+
+body main #section_uniforme #seccion_uniforme_3 #Tercer_paquete #textos_tercerpaquete .botones {
+    display: flex;
+    flex-direction: column;
+
+    position: absolute;
+    right: -350px;
+    bottom: 92.5px;
+    gap: 10px;
+}
+
+/* boton regresar */
+body main #section_uniforme #seccion_uniforme_3 #Tercer_paquete #textos_tercerpaquete .botones #btn1 {
+
+    display: flex;
+    color: white;
+    padding: 10px 30px;
+    border: solid 3px;
+    border-color: #163B17;
+    border-radius: 20px;
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+}
+
+/* hover boton regresar */
+body main #section_uniforme #seccion_uniforme_3 #Tercer_paquete #textos_tercerpaquete .botones #btn1:hover {
+
+    display: flex;
+    color: white;
+    padding: 10px 30px;
+    border: solid 3px;
+    border-color: #C96813;
+    background-color: #0C530E;
+    border-radius: 20px;
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+}
+
+
+/* boton comprar */
+body main #section_uniforme #seccion_uniforme_3 #Tercer_paquete #textos_tercerpaquete .botones #btn2 {
+
+    display: flex;
+    color: #C96813;
+    padding: 10px 35px;
+    border: solid 3px;
+    border-color: #163B17;
+    border-radius: 20px;
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+}
+
+/* hover boton comprar */
+body main #section_uniforme #seccion_uniforme_3 #Tercer_paquete #textos_tercerpaquete .botones #btn2:hover {
+
+    display: flex;
+    color: #163B17;
+    padding: 10px 35px;
+    border: solid 3px;
+    border-color: #163B17;
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    width: fit-content;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    transition: all 1.1s ease-in-out;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* SELECTOR PARA SECCION EXPERIENCIA LOS SANTOS */
+
+body main #SECTION_EXPERIENCIA_LOS_SANTOS {
+
+    width: 100vw;
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 100%;
+    padding: 150px 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+    align-items: center;
+}
+
+
+/* selector configuracin ttitulo h2 de seccion experiencia los santos */
+body main #SECTION_EXPERIENCIA_LOS_SANTOS h2 {
+    color: #E05B13;
+    font-size: 30px;
+    text-align: center;
+
+}
+
+body main #SECTION_EXPERIENCIA_LOS_SANTOS h3 {
+    color: #ffffff;
+    font-size: 28px;
+    text-align: center;
+}
+
+/* selector carcteristicas id experencia los santos */
+
+body main #SECTION_EXPERIENCIA_LOS_SANTOS #EXPERIENCIALOSSANTOS {
+    display: flex;
+    width: 1818px;
+    height: 822px;
+    padding: 50px;
+
+}
+
+/* selector de conifguracion clase cars experiencia los santos */
+body main #SECTION_EXPERIENCIA_LOS_SANTOS #EXPERIENCIALOSSANTOS .CARDS_EXPERIENCIA_LOS_SANTOS {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 40px;
+    align-items: center;
+
+
+}
+
+
+
+/* selectro configuracion tamaño de imágenes card experiencia los .CARDS_EXPERIENCIA_LOS_SANTOS */
+body main #SECTION_EXPERIENCIA_LOS_SANTOS #EXPERIENCIALOSSANTOS .CARDS_EXPERIENCIA_LOS_SANTOS img {
+    width: 480px;
+    height: 300px;
+
+}
+
+/* selector caracteirsticas de los parafos en card experiencia los santos */
+body main #SECTION_EXPERIENCIA_LOS_SANTOS #EXPERIENCIALOSSANTOS .CARDS_EXPERIENCIA_LOS_SANTOS p {
+    color: white;
+    font-size: 30px;
+}
+
+/* selector configuracion de botones cta cards en experiencia los santos */
+body main #SECTION_EXPERIENCIA_LOS_SANTOS #EXPERIENCIALOSSANTOS .CARDS_EXPERIENCIA_LOS_SANTOS a {
+    color: white;
+    display: flex;
+    padding: 20px 10px;
+    border: solid 2px;
+    border-color: #163B17;
+    border-radius: 20px;
+    width: 254px;
+    height: 64px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 30px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* SELECTORES SECCION FAN ZONE */
+
+
+body main #SECTION_FAN_ZONE {
+    display: flex;
+    width: 100%;
+
+    overflow: hidden;
+    /* position: relative; */
+}
+
+
+
+
+/* selector de seccion fanzone 1 */
+body main #SECTION_FAN_ZONE #SECTION_FAN_ZONE1 {
+
+    display: flex;
+    flex-direction: column;
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 100%;
+    padding: 100px;
+    gap: 81px;
+    align-items: center;
+    text-align: center;
+    
+
+
+
+}
+
+/* selector de titulo h2 de seccion fanzone */
+body main #SECTION_FAN_ZONE h2 {
+    color: #C96813;
+    font-size: 60px;
+    text-align: center;
+
+
+}
+
+/* selector del parrafo */
+body main #SECTION_FAN_ZONE p {
+    font-size: 40px;
+    color: white;
+    text-align: center;
+}
+
+
+/* selector del span del parrafo de fanzone */
+body main #SECTION_FAN_ZONE p span{
+    font-size: 40px;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+
+    color: rgb(235, 116, 19);
+    text-align: center;
+}
+
+/* contenedor principal del slide  */
+body main #SECTION_FAN_ZONE #patrocinadores {
+    display: flex;
+    flex-direction: column;
+    width: 1515px;
+    height: auto;
+
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    overflow: hidden;
+}
+
+
+/* conetenedor  del slide */
+body main #SECTION_FAN_ZONE #patrocinadores #sponsors {
+    display: flex;
+    gap: 150px;
+    animation: scroll 40s linear infinite;
+    -webkit-animation: scroll 40s linear infinite;
+    width: calc(150px * 20);
+    
+
+
+}
+
+
+
+/* selector de contenedor de las cars del slide */
+body main #SECTION_FAN_ZONE #patrocinadores #sponsors .slide {
+    width: 150px;
+}
+
+/* selectores para configuracion de las imganes del slide */
+body main #SECTION_FAN_ZONE #patrocinadores #sponsors .slide img {
+
+    width: 150px;
+    height: 150px;
+    transition: all 1.1s ease-in-out;
+}
+
+
+
+
+/* selector animacion key frame de slide de partocinadores de la web */
+@keyframes scroll {
+    0% {
+        -webkit-transform: translateX(0);
+        transform: translateX(0);
+    }
+
+    100% {
+        -webkit-transform: translateX(calc(-150px * 10));
+        transform: translateX(calc(-150px * 10));
+    }
+}
+
+/* selector caja contenedores de actividades culturales seccion fan zone */
+body main #SECTION_FAN_ZONE #actividades_culturales {
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+
+
+
+
+
+}
+
+
+
+
+/* selector actividades culturales cards */
+body main #SECTION_FAN_ZONE #actividades_culturales #actividades_culturales_cards {
+    gap: 300px;
+    display: flex;
+    width: 100%;
+    height: 177px;
+
+    justify-content: space-between;
+
+}
+
+/* selector de fondo de imagen card bailes */
+body main #SECTION_FAN_ZONE #actividades_culturales #actividades_culturales_cards #card_bailes {
+    background-image: url(../img/SECTION__FAN_ZONE/actividades_culturales/BAILES.jpg);
+    width: 306px;
+    height: 177px;
+
+}
+
+
+/* selector de fondo de imagen card comidas */
+body main #SECTION_FAN_ZONE #actividades_culturales #actividades_culturales_cards #card_comidas {
+    background-image: url(../img/SECTION__FAN_ZONE/actividades_culturales/COMIDAS.png);
+    width: 306px;
+    height: 177px;
+
+}
+
+
+/* selector de fondo de imagen card cimarrona y mas */
+body main #SECTION_FAN_ZONE #actividades_culturales #actividades_culturales_cards #card_cimarrona_y_mas {
+    background-image: url(../img/SECTION__FAN_ZONE/actividades_culturales/ACTIVIDADES_CULTURALES.jpg);
+    width: 306px;
+    height: 177px;
+    position: relative;
+
+}
+
+
+
+
+
+/*  selector titulos h3 actividades cultutrales*/
+body main #SECTION_FAN_ZONE #actividades_culturales h3 {
+    font-size: 30px;
+    color: white;
+    display: none;
+    position: absolute;
+    
+
+
+}
+
+
+/* selector para textos de actividades culturales */
+body main #SECTION_FAN_ZONE #actividades_culturales #actividades_culturales_cards p {
+    font-size: 10px;
+    transition: all 1.1s ease-in-out;
+
+
+}
+
+/* body main #SECTION_FAN_ZONE #actividades_culturales #actividades_culturales_cards p:hover {
+    font-size: 10px;
+    transition: all 1.1s ease-in-out;
+    font-size: 12px;
+
+
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* seccion principla de las seccion Formularios de contacto */
+
+body main #ALL_FORMS {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+/* SELECTORES PARA LA SECCION FORMULARIO_CONTACTO */
+
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    align-items: center;
+    padding: 100px;
+    gap: 20px;
+}
+
+/* selector titulos h2 seccion contactanos */
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO h2 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #C96813;
+}
+
+/* selector titulos h3 seccion contactanos */
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO h3 {
+    font-size: 30px;
+    font-weight: lighter;
+    color: white;
+}
+
+/* selector configuracion imagen principal seccion contactanos */
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO img {
+    width: 100%;
+}
+
+/* selector contenedor principal de formulario */
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO #formulario_de_contacto_main {
+    display: flex;
+    flex-direction: column;
+
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    text-align: center;
+    padding: 0px 100px;
+    gap: 10px;
+    align-items: center;
+}
+
+
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO #formulario_de_contacto_main h3 {
+    display: flex;
+    flex-direction: column;
+    font-size: 30px;
+
+
+}
+
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO #formulario_de_contacto_main .formulario_contacto {
+    width: 100%;
+    gap: 30px;
+    justify-content: space-between;
+    border-radius: 50%;
+
+}
+
+
+
+
+
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO #formulario_de_contacto_main .formulario_contacto .grupo-inputs {
+    display: flex;
+    /* flex-wrap: wrap; */
+    width: 100%;
+    border-radius: 20px;
+
+    gap: 20px;
+    justify-content: space-between;
+}
+
+
+
+
+/* selector inputs de los formularios */
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO #formulario_de_contacto_main .formulario_contacto .grupo-inputs input {
+    width: 30%;
+    gap: 20px;
+    font-size: 20px;
+    border-radius: 5px;
+}
+
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO #formulario_de_contacto_main .formulario_contacto .grupo-inputs textarea {
+    width: 100%;
+    border-radius: 5px;
+    height: 60px;
+    background-color: #ffffff;
+    font-size: 20px;
+}
+
+
+/* selector boton de formulario */
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO #formulario_de_contacto_main .formulario_contacto button {
+    width: 20%;
+
+    padding: 10px;
+    background-color: #e0922a;
+    border: solid 2px #C96813;
+    transition: all 1.5s ease-out;
+    font-size: 20px;
+
+}
+
+
+/* hover de selector de boton formulario */
+
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO #formulario_de_contacto_main .formulario_contacto button:hover {
+    width: 20%;
+
+    padding: 10px;
+    background-color: #dbaa69;
+    border: solid 2px #C96813;
+    transition: all 1.5s ease-out;
+    border-radius: 10px;
+    font-size: 22px;
+
+}
+
+/* selector configuracion zona contacto por whatsapp */
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO #formulario_de_contacto_main .whatsapp_seccion {
+    width: 60%;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+
+}
+
+/* selector  configuracion parrafo */
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO #formulario_de_contacto_main .whatsapp_seccion p {
+    color: white;
+    font-size: 30px;
+}
+
+/* selector imagen boton whatsapp */
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO #formulario_de_contacto_main .whatsapp_seccion a img {
+    width: 308px;
+    cursor: pointer;
+    /* transition: filter 1.3s ease, tranform 0.8s ease; */
+
+    /* en este efecto hover una ulz alrededor de la imgen se reresenta mediate un destello suave por defecto */
+    transition: all 1.5s ease;
+
+}
+
+/* efecto hover imgen boton whatsapp */
+body main #ALL_FORMS #SECTION_FORMULARIO_CONTACTO #formulario_de_contacto_main .whatsapp_seccion a img:hover {
+    width: 320px;
+    cursor: pointer;
+    transition: filter 0.3s ease, tranform 0.2s ease;
+
+    filter: drop-shadow(0 0 120px rgba(63, 174, 196, 0.5));
+
+}
+
+/* final de seccion formulario de contacto */
+
+
+
+
+
+
+
+
+
+
+
+/* selectores de formulario de compras */
+
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    padding: 100px 75px;
+    align-items: center;
+    
+}
+
+/* selector titulo h2 formulario de compras */
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS h2 {
+    color: #E05B13;
+    font-size: 60px;
+
+}
+
+
+/* selector titulos h3 formulario de compras */
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS h3 {
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: lighter;
+
+}
+
+/* selector article uniforme evento */
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS #uniforme_evento {
+    display: flex;
+    width: 100%;
+    gap: 41px;
+    align-items: center;
+    text-align: center;
+
+}
+
+/* selector de clase cards formulario de compras */
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS #uniforme_evento .card {
+    display: flex;
+    width: 33%;
+    flex-direction: column;
+    padding: 10px 10px;
+    gap: 17px;
+    align-items: center;
+}
+
+
+/* selector imagenes de caja de seccio formulario de compras */
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS #uniforme_evento .card img {
+    width: 100%;
+
+}
+
+/*  selector de titulo h3 seccion formulario de compras  */
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS #uniforme_evento .card h3 {
+    color: #E05B13;
+    font-size: 40px;
+    transition: all 1.1s ease-in-out;
+
+}
+
+
+/*  hover de titulo h3  */
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS #uniforme_evento .card h3:hover {
+    color: #E05B13;
+    font-size: 40px;
+    transition: all 1.1s ease-in-out;
+    text-decoration: underline;
+
+}
+
+
+
+/* SELECTOR DE BOTÓN SELECION DE PAQUETES*/
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS #uniforme_evento .card .btn {
+    display: flex;
+    font-size: 30px;
+    width: 70%;
+    padding: 10px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 20px;
+    border: 3px solid #0C530E;
+    text-decoration: none;
+    color: white;
+    transition: all 1.1s ease-in-out;
+
+
+}
+
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS #uniforme_evento .card .btn:hover {
+    display: flex;
+    font-size: 30px;
+    width: 70%;
+    padding: 10px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 20px;
+    border: 3px solid #C96813;
+    background-color: #163B17;
+
+    color: #E05B13;
+    transition: all 1.1s ease-in-out;
+
+
+}
+
+/* SELECTORES DE CONFIGURACION DE FORMULARIO DE COMPRA DE PAQUETE UNIFORMES  */
+
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS .form-pago {
+    width: 100%;
+}
+
+
+
+
+/* css del formulario */
+
+
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS .form-pago {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 24px;
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #000000b2;
+    border: 1px solid #E05B13;
+    border-radius: 50px 0px 50px 0px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* selector de div class campo */
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS .form-pago .fila {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS .form-pago .fila .campo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+
+
+/* segunda fila formulario */
+/* Hace que el número de tarjeta sea más ancho que el CVC y la fecha */
+
+/* el flex 2 indica que cualquier elemento con esta clase debe de ocupar el doble del espacio disponible en comparacion cons su elementos hermanos  */
+
+
+
+/* selector para label cvc tarjeta */
+
+#ALL_FORMS #SECTION_FORMULARIO_COMPRAS #pasarela_pago .fila-fila-tarjeta{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+#ALL_FORMS #SECTION_FORMULARIO_COMPRAS #pasarela_pago .fila-fila-tarjeta .campo {
+    width: 500px;
+}
+
+#ALL_FORMS #SECTION_FORMULARIO_COMPRAS #pasarela_pago .fila-fila-tarjeta .campo label {
+    display: flex;
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 6px;
+
+}
+
+
+/* selector para configuracion de los inputs de los forms */
+#SECTION_FORMULARIO_COMPRAS #pasarela_pago .campo input {
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.5s;
+}
+
+/*  efecto focus cambia el color del borde cuando el usuario hace click en el*/
+#SECTION_FORMULARIO_COMPRAS #pasarela_pago .campo input:focus {
+    border-color: #2563eb;
+}
+
+#SECTION_FORMULARIO_COMPRAS #pasarela_pago .resumen-total {
+    margin: 20px 0;
+    padding: 12px 16px;
+    background-color: #f8fafc;
+    border-radius: 6px;
+    font-size: 16px;
+    color: #1e293b;
+}
+
+#SECTION_FORMULARIO_COMPRAS #pasarela_pago .resumen-total p {
+    margin: 0;
+}
+
+#SECTION_FORMULARIO_COMPRAS #pasarela_pago .resumen-total span {
+    font-size: 14px;
+    color: #64748b;
+}
+
+#SECTION_FORMULARIO_COMPRAS #pasarela_pago .btn-pagar {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    background-color: #16a34a;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#SECTION_FORMULARIO_COMPRAS #pasarela_pago .btn-pagar:hover {
+    background-color: #15803d;
+}
+
+/* Adaptación media quary para tablets */
+@media (max-width: 768px) {
+    .fila {
+        flex-direction: column;
+    }
+}
+
+
+
+
+
+
+/* SELECTORES DE LA SECCION REGISTRO DE RECIBIDOS DE LA SECCION CONTACTANOS Y FORMULARIOS */
+
+
+body main #ALL_FORMS #REGISTRO_EXITOSO {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 100%;
+    align-items: center;
+    padding: 100px;
+    gap: 72px;
+    text-align: center;
+}
+
+
+body main #ALL_FORMS #REGISTRO_EXITOSO h2 {
+    color: #C96813;
+    font-size: 60px;
+
+}
+
+
+/* coantenido de registro reci */
+body main #ALL_FORMS #REGISTRO_EXITOSO #content {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    position: relative;
+
+
+}
+
+
+body main #ALL_FORMS #REGISTRO_EXITOSO #content h3 {
+
+    color: white;
+    font-size: 60px;
+
+
+
+}
+
+
+body main #ALL_FORMS #REGISTRO_EXITOSO #content h4 {
+    color: white;
+    font-size: 50px;
+}
+
+
+
+body main #ALL_FORMS #REGISTRO_EXITOSO #content #dorsal {
+
+    width: 260px;
+    padding: 10px;
+    border: solid #0e0d0d 3px;
+    border-radius: 20px;
+    background-color: #0C530E;
+
+}
+
+
+body main #ALL_FORMS #REGISTRO_EXITOSO #content p {
+    font-size: 40px;
+}
+
+body main #ALL_FORMS #REGISTRO_EXITOSO #content p span {
+    font-size: 30px;
+}
+
+
+body main #ALL_FORMS #REGISTRO_EXITOSO #content img {
+    width: 200px;
+}
+
+body main #ALL_FORMS #REGISTRO_EXITOSO #content .btn {
+
+    display: flex;
+    font-size: 30px;
+    width: 20%;
+    padding: 10px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 20px;
+    border: 3px solid #0C530E;
+    text-decoration: none;
+    color: white;
+    transition: all 1.1s ease-in-out;
+    position: absolute;
+    right: 20px;
+
+
+}
+
+body main #ALL_FORMS #REGISTRO_EXITOSO #content .btn:hover {
+
+    display: flex;
+    font-size: 30px;
+    width: 20%;
+    padding: 10px 20px;
+    justify-content: center;
+    align-items: center;
+    background-color: #0C530E;
+    gap: 10px;
+    border-radius: 20px;
+    border: 3px solid #da8019;
+    text-decoration: none;
+    color: white;
+    transition: all 1.1s ease-in-out;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* selectores seccion galeria */
+
+
+
+body main #MAIN_GALERIA {
+    display: flex;
+    flex-direction: column;
+}
+
+
+body main #MAIN_GALERIA #SECTION_GALERIA {
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 100%;
+    gap: 50px;
+
+    align-items: center;
+    justify-content:
+        space-between;
+    text-align: center;
+}
+
+body main #SECTION_GALERIA h2 {
+    color: #E05B13;
+    font-size: 60px;
+}
+
+
+
+body main #SECTION_GALERIA p {
+    color: white;
+    font-size: 40px;
+}
+
+
+/* SELECTORES DE ARTICLE SECCINES DE GALERIA */
+body main #MAIN_GALERIA #SECTION_GALERIA #secciones_cards_galeria {
+    justify-content: space-between;
+    width: 1684px;
+    height: 413px;
+    display: flex;
+    gap: 300px;
+    align-items: center;
+    text-align: center;
+
+
+}
+
+/* selector de  div cards galeria */
+body main #MAIN_GALERIA #SECTION_GALERIA #secciones_cards_galeria .cards_galeria {
+    display: flex;
+    flex-direction: column;
+    width: 362px;
+    height: 412;
+    padding: 0px;
+    gap: 67px;
+}
+
+
+
+/* SELECTOR TITULO H3 SECCIONES DE GALERIA */
+body main #MAIN_GALERIA #SECTION_GALERIA #secciones_cards_galeria h3 {
+    color: #E05B13;
+    font-size: 30px;
+}
+
+
+/* selector de imagenes seccion galeria */
+
+body main #MAIN_GALERIA #SECTION_GALERIA #secciones_cards_galeria img {
+    width: 362px;
+    height: 299px;
+    align-items: center;
+    transition: all 1.5s ease-in-out;
+}
+
+/* hover sobre imgen */
+body main #MAIN_GALERIA #SECTION_GALERIA #secciones_cards_galeria img:hover {
+    width: 362px;
+    height: 299px;
+    align-items: center;
+    transition: all 1.5s ease-in-out;
+    transform: scale(1.15);
+}
+
+
+
+
+
+/* selector boton cta vistira galeria */
+body main #MAIN_GALERIA #SECTION_GALERIA a {
+    padding: 10px 20px;
+    border: solid 1px;
+    text-decoration: none;
+    border-radius: 20px;
+    border-color: #E05B13;
+    background-color: #163b1700;
+    color: white;
+    font-size: 30px;
+    transition: all 1.2s ease-in-out;
+
+}
+
+
+body main #MAIN_GALERIA #SECTION_GALERIA a:hover {
+    padding: 10px 20px;
+    border: solid 1px;
+    text-decoration: none;
+    border-radius: 20px;
+    border-color: #E05B13;
+    background-color: #163B17;
+    color: #C96813;
+    font-size: 30px;
+    transition: all 1.2s ease-in-out;
+
+}
+
+
+/* SELECTORES DE GALERIA BERSERKER */
+body main #MAIN_GALERIA #GALERIA_BERSERKER {
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 100%;
+    gap: 50px;
+
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+
+
+
+}
+
+body main #MAIN_GALERIA #GALERIA_BERSERKER h2{
+    color: #C96813;
+    font-size: 60px;
+}
+
+body main #MAIN_GALERIA #GALERIA_BERSERKER .carrusel_container{
+    display: flex;
+    width: 1576px;
+    
+
+}
+
+
+body main #MAIN_GALERIA #GALERIA_BERSERKER .carrusel_container #btn_left{
+    
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+body main #MAIN_GALERIA #GALERIA_BERSERKER .carrusel_container .imagenes_carrusel{
+    align-items: center;
+    width: 1274px;
+    height: 490px;
+    display: flex;
+    overflow: hidden;
+    gap: 25px;
+}
+
+body main #MAIN_GALERIA #GALERIA_BERSERKER .carrusel_container .imagenes_carrusel .carrousel_item{
+    width: 500px;
+    height: 411px;
+}
+
+body main #MAIN_GALERIA #GALERIA_BERSERKER .carrusel_container .imagenes_carrusel .carrousel_item img{
+    width: 500px;
+    height: 411px;
+    
+}
+
+
+body main #MAIN_GALERIA #GALERIA_BERSERKER .carrusel_container #btn_right{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 10%;
+
+}
+
+/* contenedor de los circulos de posicion */
+body main #MAIN_GALERIA #GALERIA_BERSERKER .indicators_box{
+    display: flex;
+    width: 80%;
+    height: 100PX;
+    
+    justify-content: space-between;
+
+
+}
+
+
+/* circulos de los indicadores */
+body main #MAIN_GALERIA #GALERIA_BERSERKER .indicators_box .indicador{
+
+    background-color: white;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+
+
+}
+
+body main #MAIN_GALERIA #GALERIA_BERSERKER .btn{
+    padding: 10px 20px;
+    width: fit-content;
+    justify-content: space-between;
+    align-items: center;
+    border: solid #E05B13 3px;
+    border-radius: 25px;
+    color: white;
+    gap: 30px;
+    text-align: center;
+    font-size: 30px;
+    transition: all 1.1 ease-in-out;
+    text-decoration: none;
+    display: flex;
+
+
+}
+
+/* hover boton regresar */
+body main #MAIN_GALERIA #GALERIA_BERSERKER .btn:hover{
+    padding: 10px 20px;
+    width: fit-content;
+    justify-content: space-between;
+    align-items: center;
+    border: solid #E05B13 3px;
+    border-radius: 25px;
+    color: white;
+    gap: 30px;
+    text-align: center;
+    font-size: 30px;
+    transition: all 1.1 ease-in-out;
+    text-decoration: none;
+    display: flex;
+    background-color: #0C530E;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+
+
+}
+
+
+
+body main #MAIN_GALERIA #GALERIA_BERSERKER .btn img{
+    width: 30px;
+    
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+/* SELECTORES DE SECCION REGLAMENTO */
+
+
+
+body main #reglamento {
+
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 100%;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    display: none;
+
+
+}
+
+body main #reglamento h2{
+    color: #E05B13;
+    font-size: 60px;
+}
+
+body main #reglamento .RULES_CONTENT{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+body main #reglamento .RULES_CONTENT p{
+    color: white;
+    width: 100%;
+    font-size: 30px;
+}
+
+body main #reglamento .RULES_CONTENT p span{
+    font-size: 35px;
+    color: #e0922a;
+}
+
+
+body main #reglamento .btn{
+    display: flex;
+    width: auto;
+    padding: 10px 30px;
+    border: solid 2px #C96813;
+    border-radius: 25px;
+    background-color: rgba(255, 68, 0, 0.082);
+    font-size: 30px;
+    color: white;
+    text-decoration: none;
+    transition: all 1.1s ease-in-out;
+    align-items: center;
+    text-align: center;
+
+}
+
+body main #reglamento .btn:hover{
+    width: auto;
+    padding: 10px 30px;
+    border: solid 2px #C96813;
+    border-radius: 25px;
+    background-color: #0c530ea4;
+    font-size: 30px;
+    color: white;
+    
+    transition: all 1.1s ease-in-out;
+    align-items: center;
+    text-underline-offset: 8px;
+    text-decoration: underline;
+    
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+/* SELECTORES DE SECCION politicas */
+
+body main #politicas {
+
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+    background-image: url(../img/fondos/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 100%;
+    gap: 20px;
+
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    display: none;
+
+}
+
+body main #politicas h2{
+    color: #E05B13;
+    font-size: 60px;
+}
+
+body main #politicas .politicas_content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    align-items: left;
+    text-align: left;
+}
+
+body main #politicas .politicas_content p{
+    color: rgb(255, 255, 255);
+    width: 100%;
+    font-size: 25px;
+}
+
+body main #politicas .politicas_content p span{
+    font-size: 35px;
+    color: #e0922a;
+}
+
+
+body main #politicas .btn{
+    display: flex;
+    width: auto;
+    padding: 10px 30px;
+    border: solid 2px #C96813;
+    border-radius: 25px;
+    background-color: rgba(255, 68, 0, 0.082);
+    font-size: 30px;
+    color: white;
+    text-decoration: none;
+    transition: all 1.1s ease-in-out;
+    align-items: center;
+    text-align: center;
+
+}
+
+body main #politicas .btn:hover{
+    width: auto;
+    padding: 10px 30px;
+    border: solid 2px #C96813;
+    border-radius: 25px;
+    background-color: #0c530ea4;
+    font-size: 30px;
+    color: white;
+    
+    transition: all 1.1s ease-in-out;
+    align-items: center;
+    text-underline-offset: 8px;
+    text-decoration: underline;
+    
+    
+}
+
+/* SELECTORES DE SECCION FOOTER DE LA WEB */
+
+
+footer {
+    display: flex;
+    width: 100%;
+    height: auto;
+    background-image: url(../img/SECTION_FOOTER/SECTION_FOOTER.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    padding: 100px 50px;
+    gap: 266px;
+    align-items: top;
+
+}
+
+
+/* selector contenedor logo frame */
+footer #logo_frame {
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 374px;
+    height: 283px;
+    justify-content: space-between;
+
+}
+
+
+/* selector tamaño del logotipo */
+footer #logo_frame img {
+    width: 92px;
+
+}
+
+
+/* selctor titulo h3 de la seccion footer */
+footer h3 {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+
+
+}
+
+/* selector parrafos seccion */
+
+footer p {
+    color: white;
+    font-size: 16px;
+}
+
+
+footer a {
+    text-decoration: none;
+    color: white;
+    font-size: 26px;
+    transition: all 1.1s ease-in-out;
+
+}
+
+/* hover de enlaces rapidos y acerca de berserkers */
+footer a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 6px;
+    color: white;
+    font-size: 26px;
+    transition: all 1.1s ease-in-out;
+
+}
+
+/* selctor id redes sociales */
+footer #Enlaces_rapidos {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    text-align: left;
+    width: 200px;
+    height: 255px;
+    text-align: left;
+
+}
+
+
+footer #Redes_sociales {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: left;
+    width: 160px;
+    height: auto;
+    text-align: left;
+
+}
+
+footer #Acerca_de_Berserker {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    text-align: left;
+    width: 200px;
+    height: auto;
+    text-align: left;
+}
+
+
+/* selector configuracion frame redes sociales */
+footer #Redes_sociales {
+    width: 160px;
+    height: 244px;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+footer #Redes_sociales a img {
+    width: 50px;
+    height: 50px;
+}
+
+
+
+@media (max-width:761px) {
+
+    /* html{
+        font-size: 5px;
+    }
+    body header nav #list_nav{
+        
+        flex-direction: column;
+        background: #15803d;
+        gap: 50px;
+        position: absolute;
+        top: 100%;
+        right: 350px;
+        padding-top: 30px;
+        padding-left: 30px;
+        padding-bottom: 30px;
+    } */
+
+
+    header nav #list_nav{
+        position: absolute;
+        width: 250px;
+        background-color:  rgb(6, 44, 6);
+        flex-direction: column;
+        padding: 20px;
+        gap: 30px;
+        
+        top: -400px;
+        left: 300px;
+        transition: all .5s ease-in-out;
+        
+    }
+
+    header nav #list_nav.active{
+        top: 125px;
+        left: 300px;
+
+    }
+   
+    header nav #menu_hamburguesa{
+        display: inline-block;
+        width: 75px;
+        height: 75px;
+        
+    }
+
+
+
+}
